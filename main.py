@@ -1,4 +1,4 @@
-import requests
+import cloudscraper
 from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 import threading
@@ -9,6 +9,7 @@ import pytz
 BASE_URL = "https://www.thebostoncalendar.com"
 time_format = "%Y-%m-%d %I:%M%p EST"
 est = pytz.timezone("US/Eastern")
+scraper = cloudscraper.create_scraper()
 
 write_lock = threading.Lock()
 
@@ -29,7 +30,7 @@ def addEventTimePeriod(start_time, end_time, event_description):
 
 
 def getEventsLists(n: int):
-    content = requests.get(BASE_URL).text
+    content = scraper.get(BASE_URL).text
     soup = BeautifulSoup(content, "lxml")
     events = soup.find(id="events")  # ul of events
     n_events = events.find_all(class_="event")[:n]
@@ -58,7 +59,7 @@ def getTimePeriod(soup: BeautifulSoup) -> tuple[datetime, datetime]:
 
 def saveEventPageData(link: str):
     # get soup
-    content = requests.get(link).text
+    content = scraper.get(link).text
     soup = BeautifulSoup(content, "lxml")
     full_description = getDescriptionText(soup)
 
@@ -108,7 +109,7 @@ def saveEventPageData(link: str):
 
 
 def addEventPage(url: str):
-    content = requests.get(url).text
+    content = scraper.get(url).text
 
     soup = BeautifulSoup(content, "lxml")
 
