@@ -1,90 +1,6 @@
-# Sunday, January 04, 2026
-
-### Sunday Jazz Brunch
-
-**01/04 11:30AM - 01/04 02:00PM @ Lou's**  
-Great food. Great music. Every day of the week.  
-<a href="https://wearelous.com" target="_blank">info link</a>
-
-### Coffee+Crafts
-
-**01/04 01:00PM - 01/04 04:00PM @ Boston Fiber Company**  
-Join us every Sunday from 1pm-4pm for Coffee+Crafts!  
-<a href="https://www.bostonfibercompany.com" target="_blank">info link</a>
-
-### Poetry Open Mic at Trident
-
-**01/04 07:00PM - 01/04 09:00PM @ Trident Booksellers & Cafe**  
-Join us for a fun evening of open mic poetry!  
-<a href="https://www.tridentbookscafe.com/event/poetry-open-mic-1" target="_blank">info link</a>
-
-### SoWa Vintage Market
-
-**01/04 11:00AM - 01/04 04:00PM @ SoWa Boston**  
-SoWa Vintage MarketEVERY SUNDAY, 11 AM - 4 PMLocated downstairs at 450 Harrison Ave, the SoWa Vintage Market is Boston's weekly destination for antiques, collectibles, vintage goods, and other one-of-a-kind curiosities.  
-<a href="https://www.sowaboston.com/sowa-vintage-market" target="_blank">info link</a>
-
-### SoWa Sundays
-
-**01/04 11:00AM - 01/04 05:00PM @ SoWa Artists Guild**  
-ARTFUL SUNDAYS BRIGHTEN YOUR JANUARY.There is only one 450 Harrison Ave.  
-<a href="https://www.sowaartists.com/events" target="_blank">info link</a>
-
-# Monday, January 05, 2026
-
-### Big Ducking Bananagrams Tournament at Aeronaut
-
-**01/05 07:00PM - 01/05 09:00PM @ Aeronaut Brewing Company**  
-Greetings, Bananagrams fans and novelty duck enjoyers!  
-<a href="https://www.facebook.com/share/1A42DFhspX/" target="_blank">info link</a>
-
-### Boston Parks Winter Fitness Series
-
-**01/05 01:00PM - 04/04 01:00PM @ Boston**  
-The Boston Parks Fitness Series offers free fitness programming in Boston parks.  
-<a href="https://www.boston.gov/departments/parks-and-recreation/boston-parks-fitness-series" target="_blank">info link</a>
-
-### Weekly Queer Line & Partner Dancing
-
-**01/05 07:00PM - 01/05 10:30PM @ Upstairs @ Hennessy's**  
-617 Country is taking over Upstairs @ Hennessy's every Monday with our queer country culture from 7 - 10:30 PM.  
-<a href="https://" target="_blank">info link</a>
-
-# Tuesday, January 06, 2026
-
-### Three Kings Day at City Hall
-
-**01/06 12:00PM - 01/06 01:30PM @ City Hall**  
-Join us for a midday celebration of Three Kings Day (Día de los Reyes) with hot chocolate and King’s Cake at City Hall!  
-<a href="https://www.boston.gov/calendar/three-kings-day-city-hall" target="_blank">info link</a>
-
-### Boston Parks Winter Fitness Series
-
-**01/05 01:00PM - 04/04 01:00PM @ Boston**  
-The Boston Parks Fitness Series offers free fitness programming in Boston parks.  
-<a href="https://www.boston.gov/departments/parks-and-recreation/boston-parks-fitness-series" target="_blank">info link</a>
-
-### Hooks & Books
-
-**01/06 07:00PM - 01/06 09:00PM @ Trident Booksellers & Cafe**  
-No RSVP is needed! Join us for a cozy evening of creativity in our upstairs cafe!  
-<a href="https://tridentbookscafe.com/event/2025-09-02/hooks-and-books" target="_blank">info link</a>
-
 # Wednesday, January 07, 2026
 
-### Boston Parks Winter Fitness Series
-
-**01/05 01:00PM - 04/04 01:00PM @ Boston**  
-The Boston Parks Fitness Series offers free fitness programming in Boston parks.  
-<a href="https://www.boston.gov/departments/parks-and-recreation/boston-parks-fitness-series" target="_blank">info link</a>
-
 # Thursday, January 08, 2026
-
-### Boston Parks Winter Fitness Series
-
-**01/05 01:00PM - 04/04 01:00PM @ Boston**  
-The Boston Parks Fitness Series offers free fitness programming in Boston parks.  
-<a href="https://www.boston.gov/departments/parks-and-recreation/boston-parks-fitness-series" target="_blank">info link</a>
 
 ### GBH Jazz Night with Andrew Stern and John Lockwood
 
@@ -93,12 +9,6 @@ Boston-based guitarist, performer, and composer Andrew Stern teams up with bassi
 <a href="https://www.wgbh.org/events/gbh-jazz-nights-at-the-bpl-with-andrew-stern-and-john-lockwood" target="_blank">info link</a>
 
 # Friday, January 09, 2026
-
-### Boston Parks Winter Fitness Series
-
-**01/05 01:00PM - 04/04 01:00PM @ Boston**  
-The Boston Parks Fitness Series offers free fitness programming in Boston parks.  
-<a href="https://www.boston.gov/departments/parks-and-recreation/boston-parks-fitness-series" target="_blank">info link</a>
 
 ### Jamie's Ice Cream Cambridge 1 Year Party
 
@@ -126,12 +36,6 @@ This growing neighborhood friendly competition is coming in like a winter storm!
 
 # Saturday, January 10, 2026
 
-### Boston Parks Winter Fitness Series
-
-**01/05 01:00PM - 04/04 01:00PM @ Boston**  
-The Boston Parks Fitness Series offers free fitness programming in Boston parks.  
-<a href="https://www.boston.gov/departments/parks-and-recreation/boston-parks-fitness-series" target="_blank">info link</a>
-
 ### Three Kings Day Celebration
 
 **01/10 01:00PM - 01/10 03:00PM @ Hyde Square Task Force**  
@@ -149,4 +53,22 @@ Boston Bikes, in collaboration with MassBike, is organizing a winter group ride 
 **01/10 01:00PM - 01/10 02:15PM @ Fanieul Hall (Dock Square)**  
 This Revolution will be Televised!Follow the founding fathers in a lively 75-minute guided Boston history tour powered by stories, scrolls, and street-level drama!  
 <a href="https://scrollstroll.com/americas-anniversary/" target="_blank">info link</a>
+
+# Sunday, January 11, 2026
+
+### Fly Together Fitness Winter Open House (Pole Dance, Chair Dance, & More!)
+
+**01/11 01:00PM - 01/11 03:00PM @ Fly Together Fitness Watertown**  
+Ready to feel strong, confident, and joyful?  
+<a href="https://momence.com/l/XehnjowD" target="_blank">info link</a>
+
+### Pups + Pints at CanalSide Food + Drink
+
+**01/11 02:00PM - 01/11 04:00PM @ CanalSide at CambridgeSide**  
+CambridgeSide will host Pups + Pints on Sunday, January 11 from 2pm to 4pm.  
+<a href="https://www.cambridgeside.com" target="_blank">info link</a>
+
+# Monday, January 12, 2026
+
+# Tuesday, January 13, 2026
 
