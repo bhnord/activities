@@ -1,7 +1,7 @@
 name: run main.py
 on:
   schedule:
-    - cron: 0 0 * * 3 #every day 12am
+    - cron: 0 0 * * 3 #every wednesday 12am utc
   workflow_dispatch:
 jobs:
   build:
