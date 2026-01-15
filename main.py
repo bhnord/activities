@@ -3,10 +3,14 @@ from bs4 import BeautifulSoup
 from concurrent.futures import ThreadPoolExecutor
 import threading
 import re
-from datetime import datetime, timedelta
 import pytz
+import urllib.parse
+from urllib.parse import urlparse
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 BASE_URL = "https://www.thebostoncalendar.com"
+NUM_DESCRIPTION_SENTENCES = 3
 time_format = "%Y-%m-%d %I:%M%p EST"
 est = pytz.timezone("US/Eastern")
 scraper = cloudscraper.create_scraper()
@@ -43,7 +47,7 @@ def getEventsLists(n: int):
 
 def getDescriptionText(soup: BeautifulSoup) -> str:
     text = soup.find(id="event_description")
-    return text.text.strip() if text is not None else ""
+    return text.get_text(separator="\n", strip=True) if text is not None else ""
 
 
 def getTimePeriod(soup: BeautifulSoup) -> tuple[datetime, datetime]:
@@ -63,12 +67,12 @@ def saveEventPageData(link: str):
     soup = BeautifulSoup(content, "lxml")
     full_description = getDescriptionText(soup)
 
-    shortened_description = re.match(
-        r"^[^.!?].{40,}?[.!?]", full_description, re.IGNORECASE
-    )
+    sentences = re.findall(r".*?[.!?]", full_description, re.IGNORECASE)
+    firstNSentences = min(len(sentences), NUM_DESCRIPTION_SENTENCES)
+
     description = (
-        shortened_description.group(0).strip()
-        if shortened_description
+        " ".join([s.strip() for s in sentences[:firstNSentences]])
+        if sentences
         else full_description
     )
 
@@ -97,11 +101,27 @@ def saveEventPageData(link: str):
             + location
             + "**"
             + "  \n"
+            + "*Source: ["
+            + urlparse(link).netloc
+            + "]("
+            + link
+            + ")*"
+            + "  \n"
             + description
             + "  \n"
             + '<a href="'
             + url
-            + '" target="_blank">info link</a>\n\n'
+            + '" target="_blank">info link</a>'
+            + "  \n"
+            + "[google cal]("
+            + google_calendar_event_link(
+                (start_time, end_time),
+                event_name,
+                full_description + "\n\nlink: " + url,
+                location,
+            )
+            + ")"
+            + "\n\n"
         )
         addEventTimePeriod(start_time, end_time, event)
     except Exception as e:
@@ -121,6 +141,39 @@ def addEventPage(url: str):
     ]
     with ThreadPoolExecutor(max_workers=4) as executor:
         executor.map(saveEventPageData, links)
+
+
+EST = ZoneInfo("America/New_York")
+
+
+def google_calendar_event_link(
+    event_times: tuple[datetime, datetime], title: str, description: str, location: str
+) -> str:
+    start, end = event_times
+
+    # Attach EST if datetimes are naive
+    if start.tzinfo is None:
+        start = start.replace(tzinfo=EST)
+    if end.tzinfo is None:
+        end = end.replace(tzinfo=EST)
+
+    # Convert to UTC for Google Calendar
+    start_utc = start.astimezone(timezone.utc)
+    end_utc = end.astimezone(timezone.utc)
+
+    start_str = start_utc.strftime("%Y%m%dT%H%M%SZ")
+    end_str = end_utc.strftime("%Y%m%dT%H%M%SZ")
+
+    base_url = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+
+    params = {
+        "text": title,
+        "dates": f"{start_str}/{end_str}",
+        "details": description,
+        "location": location,
+    }
+
+    return base_url + "&" + urllib.parse.urlencode(params)
 
 
 if __name__ == "__main__":
