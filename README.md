@@ -1,5 +1,3 @@
-# Tuesday, January 20, 2026
-
 # Wednesday, January 21, 2026
 
 # Thursday, January 22, 2026
@@ -91,4 +89,6 @@ This beloved Spark Newton signature event brings Newton’s neighborhoods to lif
 Celebrate the opening of MAAM’s newest exhibitions! . .  
 <a href="https://maam.massart.edu/twilight-openingparty" target="_blank">info link</a>  
 [google cal](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Twilight+at+MAAM%3A+Opening+Party&dates=20260126T230000Z%2F20260127T020000Z&details=Celebrate+the+opening+of+MAAM%E2%80%99s+newest+exhibitions%21+Immerse+yourself+in+a+galactic+world+populated+by+mythical%2C+wool+sculptures+in%0AMasako+Miki%3A+Midnight+March%0A.+And+witness+an+enduring+vision+of+equity%2C+experimentation%2C+and+community+in%0APress+%26+Pull%3A+Two+Decades+at+the+Robert+Blackburn+Printmaking+Workshop%0A.%0AEnjoy+complimentary+beverages+and+small+bites+to+round+out+the+evening.+It%E2%80%99s+a+party%21%0ATicketing+Notice%0AThis+event+is+free+with+advance+registration.+MAAM+may+accommodate+unregistered+walk-up+guests+on+the+evening+of+this+event+only+as+capacity+allows%3B+walk-up+tickets+on+the+evening+of+the+event+are+not+guaranteed.+Evening+events+often+sell+out%3B+plan+ahead+and+register+in+advance.%0AFree%21%0ATickets+available+January+1%2C+2026%0AFood+%26+Beverage%0ABeverages+ticketed%2C+maximum+two+per+person.+Note+food+and+beverages+will+only+be+permitted+on+the+first+floor+of+the+museum+during+this+event.%0ADocumentation+Notice%0APhotos+and%2For+videos+will+be+taken+at+this+event.+By+attending+this+event%2C+you+acknowledge+and+agree+that+your+likeness+may+be+included+in+photos+and+videos+of+the+event+and+that+those+photos+and+videos+may+be+used+by+MassArt+in+connection+with+MassArt+and+MassArt+Art+Museum+communications.+If+you+do+not+agree+with+this+usage%2C+please+notify+a+staff+member+upon+arrival+to+receive+a+no-photo+sticker.%0AAccess%0AMassArt+Art+Museum+is+committed+to+creating+a+welcoming%2C+accessible%2C+and+inclusive+environment+during+in-person+and+virtual+programs+and+events.+To+request+an+access+or+disability-related+accommodation%2C+please+contact+MassArt+Art+Museum+at%0A%5Bemail%C2%A0protected%5D%0Aat+least+two+weeks+before+the+date+of+the+event.%0A%0Alink%3A+https%3A%2F%2Fmaam.massart.edu%2Ftwilight-openingparty&location=MassArt+Art+Museum+%28MAAM%29)
+
+# Tuesday, January 27, 2026
 
